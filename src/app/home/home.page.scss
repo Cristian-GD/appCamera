@@ -1,27 +1,48 @@
-#container {
+.boton-container {
+  padding: 16px;
+  margin-top: 10px;
+}
+
+ion-card {
+  margin: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  
+  ion-img {
+    max-height: 300px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+  
+  ion-card-header {
+    padding-bottom: 0;
+  }
+  
+  ion-card-content {
+    padding-top: 8px;
+  }
+}
+
+.acciones {
+  margin-top: 12px;
+  
+  ion-button {
+    margin: 4px;
+  }
+}
+
+.empty-message {
   text-align: center;
-
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
-}
-
-#container strong {
-  font-size: 20px;
-  line-height: 26px;
-}
-
-#container p {
-  font-size: 16px;
-  line-height: 22px;
-
+  margin-top: 60px;
   color: #8c8c8c;
-
-  margin: 0;
-}
-
-#container a {
-  text-decoration: none;
+  
+  ion-icon {
+    font-size: 64px;
+    margin-bottom: 16px;
+  }
+  
+  p {
+    font-size: 16px;
+  }
 }
